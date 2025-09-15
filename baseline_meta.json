@@ -1,0 +1,15 @@
+{
+  "classes": [
+    "cane",
+    "cavallo",
+    "elefante",
+    "farfalla",
+    "gallina",
+    "gatto",
+    "mucca",
+    "pecora",
+    "ragno",
+    "scoiattolo"
+  ],
+  "test_acc": 0.9209857723577236
+}
